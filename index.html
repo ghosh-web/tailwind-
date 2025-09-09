@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.css" rel="stylesheet" />
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="./css/style.css">
+<!-- font -->
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/brands.min.css">
+      <style>
+    @import url('https://fonts.googleapis.com/css2?family=Gloria+Hallelujah&display=swap');
+  </style>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+  </style>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Lavishly+Yours&display=swap');
+  </style>
+</head>
+
+<body>
+
+    </head>
+    <!-- topbar start -->
+    <topbar class="bg-gray-100">
+        <div class="topbar bg-purple-800 text-white font-bold overflow-hidden whitespace-nowrap">
+            <div class="slide-text inline-block">
+                <span class="mx-2">CASH</span>
+                <span class="mx-2">ON</span>
+                <span class="mx-2">DELIVERY</span>
+                <span class="mx-2">AVAILABLE</span>
+            </div>
+        </div>
+        <!-- topbar end -->
+        <!-- navbar start -->
+        <nav class="w-full bg-gray-50 shadow-sm">
+            <div class="max-w-full mx-auto  sm:px-6 lg:px-8">
+                <div class="flex justify-between items-center py-3">
+
+                    <!-- Logo -->
+                    <a href="#" class="flex items-center">
+                        <img src="./image/barsha-silpayan logo.png" alt="Logo" class="h-20 w-auto">
+                    </a>
+
+                    <!-- Menu (centered on desktop) -->
+                    <div class="hidden md:flex space-x-8 text-purple-700 font-semibold text-lg">
+                        <a href="#" class="hover:text-purple-900">HOME</a>
+                        <a href="#" class="hover:text-purple-900">ABOUT US</a>
+                        <div class="relative group">
+                            <!-- Trigger -->
+                            <button class="flex items-center space-x-1 hover:text-purple-900">
+                                <span>CATEGORY</span>
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M19 9l-7 7-7-7" />
+                                </svg>
+                            </button>
+
+                            <!-- Dropdown -->
+                            <div
+                                class="absolute left-0 mt-2 w-40 bg-white shadow-lg rounded-md hidden group-hover:block z-50">
+                                <a href="#" class="block px-2  py-1 hover:bg-gray-100">Matka Silk Sarees</a>
+                                <a href="#" class="block px-2  py-1 hover:bg-gray-100">Baluchari Saree</a>
+                                <a href="#" class="block px-2  py-1 hover:bg-gray-100">Silk Stitch Saree</a>
+                                <a href="#" class="block px-2  py-1 hover:bg-gray-100">Tussar Sarees</a>
+                                <a href="#" class="block px-2 py-1 hover:bg-gray-100">Garad Saree</a>
+                                <a href="#" class="block px-2  py-1 hover:bg-gray-100">Katan Silk Saree</a>
+                            </div>
+                        </div>
+                        <a href="#" class="hover:text-purple-900">BLOG</a>
+                        <a href="#" class="hover:text-purple-900">CONTACT US</a>
+                    </div>
+
+                    <!-- Icons -->
+                    <div class="flex items-center space-x-5">
+                        <button>
+                            <svg class="w-5 h-5 text-purple-700 hover:text-purple-900" fill="currentColor"
+                                viewBox="0 0 20 20">
+                                <path fill-rule="evenodd"
+                                    d="M12.9 14.32a8 8 0 111.414-1.414l4.387 4.387a1 1 0 01-1.414 1.414l-4.387-4.387zM14 8a6 6 0 11-12 0 6 6 0 0112 0z"
+                                    clip-rule="evenodd" />
+                            </svg>
+                        </button>
+                        <button>
+                            <svg class="w-5 h-5 text-purple-700 hover:text-purple-900" fill="currentColor"
+                                viewBox="0 0 24 24">
+                                <path
+                                    d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13l-1.293 2.293A1 1 0 007 17h12a1 1 0 00.894-1.447L18 9M7 13V6h11" />
+                            </svg>
+                        </button>
+                        <button>
+                            <svg class="w-5 h-5 text-purple-700 hover:text-purple-900" fill="currentColor"
+                                viewBox="0 0 24 24">
+                                <path fill-rule="evenodd"
+                                    d="M12 12c2.21 0 4-1.79 4-4S14.21 4 12 4s-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"
+                                    clip-rule="evenodd" />
+                            </svg>
+                        </button>
+                    </div>
+
+
+                    <div class="md:hidden">
+                        <button id="menu-btn" class="text-purple-700 focus:outline-none">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M4 6h16M4 12h16M4 18h16" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+
+            <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+                <a href="#" class="block px-4 py-2 text-purple-700 hover:bg-gray-100">HOME</a>
+                <a href="#" class="block px-4 py-2 text-purple-700 hover:bg-gray-100">ABOUT US</a>
+                <a href="#" class="block px-4 py-2 text-purple-700 hover:bg-gray-100">CATEGORY</a>
+                <a href="#" class="block px-4 py-2 text-purple-700 hover:bg-gray-100">BLOG</a>
+                <a href="#" class="block px-4 py-2 text-purple-700 hover:bg-gray-100">CONTACT US</a>
+            </div>
+        </nav>
+
+        <!-- navbar end -->
+
+        <!-- banner start -->
+        <section class="relative w-full max-sm:h-[50vh] h-screen overflow-hidden">
+            <div class="relative w-full h-full">
+                <!-- Carousel wrapper -->
+                <div id="carousel" class="relative w-full h-full">
+
+                    <!-- Slides -->
+                    <div class="absolute inset-0 opacity-100 transition-opacity duration-1000 ease-in-out"
+                        data-carousel-item>
+                        <img src="./image/barsha silpayan banner 1.png" alt="Banner 1" class="w-full h-auto">
+                    </div>
+
+                    <div class="absolute inset-0 opacity-0 transition-opacity duration-1000 ease-in-out"
+                        data-carousel-item>
+                        <img src="./image/banner4.png" alt="Banner 2" class="w-full h-auto">
+                    </div>
+
+                    <div class="absolute inset-0 opacity-0 transition-opacity duration-1000 ease-in-out"
+                        data-carousel-item>
+                        <img src="./image/Banner text big.png" alt="Banner 3" class="w-full h-auto">
+                    </div>
+
+                    <div class="absolute inset-0 opacity-0 transition-opacity duration-1000 ease-in-out"
+                        data-carousel-item>
+                        <img src="./image/barsha silpayan banner2.png" alt="Banner 4" class="w-full h-auto">
+                    </div>
+
+                    <div class="absolute inset-0 opacity-0 transition-opacity duration-1000 ease-in-out"
+                        data-carousel-item>
+                        <img src="./image/barsha silpayan banner 2(1).png" alt="Banner 5" class="w-full h-auto">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- banner end -->
+
+        <!-- category start -->
+        <section class="py-12 categories">
+            <div class="container max-w-full mx-auto text-center">
+                <h2 class="text-4xl md:text-5xl font-normal mb-6 text-purple-700 font-Geprgia">
+                    Categories
+                </h2>
+
+                <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
+
+                    <!-- Category Item -->
+                    <div class="p-3">
+                        <img src="./image/img1.jpg" alt="Kantha"
+                            class="w-full max-w-[350px] h-[220px] mx-auto object-cover rounded-full border-4 border-purple-700 shadow-md transition duration-300 ease-in-out hover:scale-105 hover:shadow-lg" />
+                        <p class="mt-2 font-medium text-fuchsia-900 font-franklin">Kantha</p>
+                    </div>
+
+                    <div class="p-3">
+                        <img src="./image/img2.jpg" alt="Tussar"
+                            class="w-full max-w-[350px] h-[220px] mx-auto object-cover rounded-full border-4 border-purple-700 shadow-md transition duration-300 ease-in-out hover:scale-105 hover:shadow-lg" />
+                        <p class="mt-2 font-medium text-fuchsia-900  font-franklin">Tussar</p>
+                    </div>
+
+                    <div class="p-3">
+                        <img src="./image/img4.png" alt="Bangalore Silk"
+                            class="w-full max-w-[350px] h-[220px] mx-auto object-cover rounded-full border-4 border-purple-700 shadow-md transition duration-300 ease-in-out hover:scale-105 hover:shadow-lg" />
+                        <p class="mt-2 font-medium text-fuchsia-900  font-franklin">Bangalore Silk</p>
+                    </div>
+
+                    <div class="p-3">
+                        <img src="./image/img3.png" alt="Gujarati"
+                            class="w-full max-w-[350px] h-[220px] mx-auto object-cover rounded-full border-4 border-purple-700 shadow-md transition duration-300 ease-in-out hover:scale-105 hover:shadow-lg" />
+                        <p class="mt-2 font-medium text-fuchsia-900  font-franklin">Gujarati</p>
+                    </div>
+
+                    <div class="p-3">
+                        <img src="./image/img5.png" alt="Fulkari"
+                            class="w-full max-w-[350px] h-[220px] mx-auto object-cover rounded-full border-4 border-purple-700 shadow-md transition duration-300 ease-in-out hover:scale-105 hover:shadow-lg" />
+                        <p class="mt-2 font-medium text-fuchsia-900  font-franklin">Fulkari</p>
+                    </div>
+
+                    <div class="p-3">
+                        <img src="./image/img6.png" alt="Resham Kota"
+                            class="w-full max-w-[350px] h-[220px] mx-auto object-cover rounded-full border-4 border-purple-700 shadow-md transition duration-300 ease-in-out hover:scale-105 hover:shadow-lg" />
+                        <p class="mt-2 font-medium text-fuchsia-900  font-franklin">Resham Kota</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        <!-- category end -->
+        <!-- best seller start -->
+
+        <section class="best-seller py-12 bg-gray-50">
+            <div class="max-w-full mx-auto px-4">
+                <h3 class="text-center text-purple-700 text-4xl font-Geprgia text-[50px] mb-10">
+                    Our Exclusive Collection
+                </h3>
+
+                <div class="swiper mySwiper">
+                    <div class="swiper-wrapper">
+                        <!-- Product 1 -->
+                        <div class="swiper-slide">
+                            <div
+                                class="product-card text-center bg-white border border-gray-200 rounded-xl shadow-sm hover:shadow-lg transition-transform hover:-translate-y-1 p-4">
+                                <img src="./image/POSTER1.webp" alt="Product 1" class="rounded-md mx-auto mb-3" />
+                                <span class="price block text-purple-700  text-[16px] font-franklin  py-2 px-2">
+                                    Tussar Handpainting kantha stich saree with Blouse Piece
+                                </span>
+                            </div>
+                        </div>
+
+                        <!-- Product 2 -->
+                        <div class="swiper-slide">
+                            <div
+                                class="product-card text-center bg-white border border-gray-200 rounded-xl shadow-sm hover:shadow-lg transition-transform hover:-translate-y-1 p-4">
+                                <img src="./image/POSTER2.png" alt="Product 2" class="rounded-md mx-auto mb-3" />
+                                <span class="price block text-purple-700  text-[16px] font-franklin py-2 px-2">
+                                    Pure Bangalore Kantha Stitch with Blouse Piece
+                                </span>
+                            </div>
+                        </div>
+
+                        <!-- Product 3 -->
+                        <div class="swiper-slide">
+                            <div
+                                class="product-card text-center bg-white border border-gray-200 rounded-xl shadow-sm hover:shadow-lg transition-transform hover:-translate-y-1 p-4">
+                                <img src="./image/POSTER3.webp" alt="Product 3" class="rounded-md mx-auto mb-3" />
+                                <span class="price block text-purple-700  text-[16px] font-franklin py-2 px-2">
+                                    Tussar Cutwork Applique Kanta Saree with Blouse Piece
+                                </span>
+                            </div>
+                        </div>
+
+                        <!-- product 4 -->
+                        <div class="swiper-slide">
+                            <div
+                                class="product-card text-center bg-white border border-gray-200 rounded-xl shadow-sm hover:shadow-lg transition-transform hover:-translate-y-1 p-4">
+                                <img src="./image/POSTER4.webp" alt="Product 4" class="rounded-md mx-auto mb-3" />
+                                <span class="price block text-purple-700  text-[16px] font-franklin py-2 px-2">
+                                    Gachi Tussar Kantha Stitch Saree with Blouse Piece
+                                </span>
+                            </div>
+                        </div>
+                        <!-- product 6 -->
+                        <div class="swiper-slide">
+                            <div
+                                class="product-card text-center bg-white border border-gray-200 rounded-xl shadow-sm hover:shadow-lg transition-transform hover:-translate-y-1 p-4">
+                                <img src="./image/POSTER6.webp" alt="Product 6" class="rounded-md mx-auto mb-3" />
+                                <span class="price block text-purple-700  text-[16px] font-franklin py-2 px-2">
+                                    Tussar Kantha Stitch Saree with Blouse Piece
+                                </span>
+                            </div>
+                        </div>
+
+                        <!-- product 7 -->
+                        <div class="swiper-slide">
+                            <div
+                                class="product-card text-center bg-white border border-gray-200 rounded-xl shadow-sm hover:shadow-lg transition-transform hover:-translate-y-1 p-4">
+                                <img src="./image/POSTER7.webp" alt="Product 7" class="rounded-md mx-auto mb-3" />
+                                <span class="price block text-purple-700  text-[16px] font-franklin py-2 px-2">
+                                    Pure Bangalore Reverse Kantha Saree with Blouse Piece
+                                </span>
+                            </div>
+                        </div>
+                        <!-- product 8 -->
+                        <div class="swiper-slide">
+                            <div
+                                class="product-card text-center bg-white border border-gray-200 rounded-xl shadow-sm hover:shadow-lg transition-transform hover:-translate-y-1 p-4">
+                                <img src="./image/POSTER8.webp" alt="Product 8" class="rounded-md mx-auto mb-3" />
+                                <span class="price block text-purple-700  text-[16px] font-franklin py-2 px-2">
+                                    Bishnupuri Katan Kantha Saree with Blouse Piece
+                                </span>
+                            </div>
+                        </div>
+                        <!-- product 9 -->
+                        <div class="swiper-slide">
+                            <div
+                                class="product-card text-center bg-white border border-gray-200 rounded-xl shadow-sm hover:shadow-lg transition-transform hover:-translate-y-1 p-4">
+                                <img src="./image/POSTER9.webp" alt="Product 9" class="rounded-md mx-auto mb-3" />
+                                <span class="price block text-purple-700  text-[16px] font-franklin py-2 px-2">
+                                    Tussar Cutwork Applique Kantha Saree with Blouse Piece
+                                </span>
+                            </div>
+                        </div>
+                        <!-- product 10 -->
+                        <div class="swiper-slide">
+                            <div
+                                class="product-card text-center bg-white border border-gray-200 rounded-xl shadow-sm hover:shadow-lg transition-transform hover:-translate-y-1 p-4">
+                                <img src="./image/POSTER10.webp" alt="Product 10" class="rounded-md mx-auto mb-3" />
+                                <span class="price block text-purple-700 text-[16px] font-franklin py-2 px-2">
+                                    Batik kantha sarees on art silk/blended Bangalore silk with Blouse Piece
+                                </span>
+                            </div>
+                        </div>
+                        <!-- product 11 -->
+                        <div class="swiper-slide">
+                            <div
+                                class="product-card text-center bg-white border border-gray-200 rounded-xl shadow-sm hover:shadow-lg transition-transform hover:-translate-y-1 p-4">
+                                <img src="./image/POSTER11.webp" alt="Product 11" class="rounded-md mx-auto mb-3" />
+                                <span class="price block text-purple-700 text-[16px] font-franklin py-2 px-2">
+                                    Batik kantha sarees on art silk/blended Bangalore silk with Blouse Piece
+                                </span>
+                            </div>
+                        </div>
+                        <!-- product 12 -->
+                        <div class="swiper-slide">
+                            <div
+                                class="product-card text-center bg-white border border-gray-200 rounded-xl shadow-sm hover:shadow-lg transition-transform hover:-translate-y-1 p-4">
+                                <img src="./image/POSTER12.webp" alt="Product 12" class="rounded-md mx-auto mb-3" />
+                                <span class="price block text-purple-700  text-[16px] font-franklin py-2 px-2">
+                                    Pure Bangalore silk Kantha with Blouse Piece
+                                </span>
+                            </div>
+                        </div>
+                        <!-- Add rest of products like above ... -->
+                    </div>
+
+                    <!-- Navigation & Pagination -->
+                    <div class="swiper-button-next !text-black hover:!text-purple-700"></div>
+                    <div class="swiper-button-prev !text-black hover:!text-purple-700"></div>
+                    <div class="swiper-pagination !bottom-0"></div>
+                </div>
+            </div>
+        </section>
+        <!-- best seller end -->
+
+        <!-- youtube start -->
+        <section class="py-12 bg-white">
+            <div class="w-full px-4 md:px-8">
+                <h4 class="text-center text-purple-700 text-4xl font-Geprgia text-[50px] mb-10">Our Videos &amp; Gallery
+                </h4>
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 items-center">
+
+                    <!-- YouTube Video -->
+                    <div class="w-full">
+                        <div class="aspect-w-16 aspect-h-9">
+                            <iframe class="w-full h-[400px] rounded-xl shadow-md"
+                                src="https://www.youtube.com/embed/Lvvy93L5abg?si=tF4UjWgGOjiVwbOA"
+                                title="YouTube video player" frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                            </iframe>
+                        </div>
+                    </div>
+                    <div class="relative w-full overflow-hidden rounded-xl shadow-md">
+                        <div id="slider" class="relative flex transition-transform duration-700 ease-in-out">
+
+                            <!-- Slide 1 -->
+                            <div class="min-w-full">
+                                <img src="./image/TEMPLE BANNER.png" alt="Image 1"
+                                    class="w-full h-[400px] object-cover">
+                            </div>
+
+                            <!-- Slide 2 -->
+                            <div class="min-w-full">
+                                <img src="./image/Group 116.png" alt="Image 2" class="w-full h-[400px] object-cover">
+                            </div>
+
+                        </div>
+
+                        <!-- Controls -->
+                        <button id="prev"
+                            class="absolute top-1/2 left-4 -translate-y-1/2 bg-black/40 text-white p-2 rounded-full hover:bg-black/70">
+                            &#10094;
+                        </button>
+                        <button id="next"
+                            class="absolute top-1/2 right-4 -translate-y-1/2 bg-black/40 text-white p-2 rounded-full hover:bg-black/70">
+                            &#10095;
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+            </div>
+        </section>
+
+        <!-- youtube end -->
+
+<!-- poster start -->
+<section class="poster py-12">
+  <div class="containermax-w-full  mx-auto px-4">
+    <h4
+      class="poster-title text-center mb-10 font-Geprgia text-[50px] text-purple-700 font-serif
+      xl:text-[42px] lg:text-[36px] md:text-[28px] sm:text-[24px] max-[400px]:text-[20px]"
+    >
+      India’s Best Online Store for Kantha Stitch & Silk Sarees
+    </h4>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 justify-center">
+      <!-- Poster 1 -->
+      <div
+        class="poster-img overflow-hidden rounded-xl shadow-md transition-transform duration-300 ease-in-out hover:-translate-y-1 hover:shadow-2xl"
+      >
+        <img
+          src="./image/BIG POSTER 1.png"
+          alt="Kantha Stitch Saree Poster"
+          class="w-full h-auto transition-transform duration-300 ease-in-out hover:scale-105"
+        />
+      </div>
+
+      <!-- Poster 2 -->
+      <div
+        class="poster-img overflow-hidden rounded-xl shadow-md transition-transform duration-300 ease-in-out hover:-translate-y-1 hover:shadow-2xl"
+      >
+        <img
+          src="./image/BIG POSTER 2.png"
+          alt="Silk Saree Poster"
+          class="w-full h-auto transition-transform duration-300 ease-in-out hover:scale-105"
+        />
+      </div>
+
+      <!-- Poster 3 -->
+      <div
+        class="poster-img overflow-hidden rounded-xl shadow-md transition-transform duration-300 ease-in-out hover:-translate-y-1 hover:shadow-2xl"
+      >
+        <img
+          src="./image/BIG POSTER3.png"
+          alt="Handcrafted Saree Poster"
+          class="w-full h-auto transition-transform duration-300 ease-in-out hover:scale-105"
+        />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- poster end -->
+
+<!-- our product start -->
+<section class="py-12">
+  <div class="container max-w-full mx-auto text-center">
+    <h3 class="text-[50px] mb-5 font-normal text-purple-800 font-serif sm:text-[40px] md:text-[40px] lg:text-[50px]">
+      Our Collection
+    </h3>
+
+    <!-- Swiper -->
+    <div class="swiper mySwiper">
+      <div class="swiper-wrapper">
+
+        <!-- Slide 1 -->
+        <div class="swiper-slide">
+          <div class="p-2">
+            <img src="./image/POSTER1.webp" alt="Kantha"
+              class="bg-purple-800 object-cover w-full max-w-[360px] h-[500px] sm:max-w-[280px] sm:h-[400px] md:max-w-[200px] md:h-[350px] lg:max-w-[300px] lg:h-[400px] xs:max-w-[130px] xs:h-[200px] max-[400px]:max-w-[100px] max-[400px]:h-[160px] rounded-lg shadow-md mx-auto transition-transform duration-300 ease-in-out hover:scale-[1.01] hover:shadow-xl" />
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="swiper-slide">
+          <div class="p-2">
+            <img src="./image/poster10.webp" alt="Tussar"
+              class="bg-purple-800 object-cover w-full max-w-[360px] h-[500px] sm:max-w-[280px] sm:h-[400px] md:max-w-[200px] md:h-[350px] lg:max-w-[300px] lg:h-[400px] xs:max-w-[130px] xs:h-[200px] max-[400px]:max-w-[100px] max-[400px]:h-[160px] rounded-lg shadow-md mx-auto transition-transform duration-300 ease-in-out hover:scale-[1.01] hover:shadow-xl" />
+          </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="swiper-slide">
+          <div class="p-2">
+            <img src="./image/POSTER11.webp" alt="Bangalore Silk"
+              class="bg-purple-800 object-cover w-full max-w-[360px] h-[500px] sm:max-w-[280px] sm:h-[400px] md:max-w-[200px] md:h-[350px] lg:max-w-[300px] lg:h-[400px] xs:max-w-[130px] xs:h-[200px] max-[400px]:max-w-[100px] max-[400px]:h-[160px] rounded-lg shadow-md mx-auto transition-transform duration-300 ease-in-out hover:scale-[1.01] hover:shadow-xl" />
+          </div>
+        </div>
+
+        <!-- Slide 4 -->
+        <div class="swiper-slide">
+          <div class="p-2">
+            <img src="./image/POSTER12.webp" alt="Madhubani"
+              class="bg-purple-800 object-cover w-full max-w-[360px] h-[500px] sm:max-w-[280px] sm:h-[400px] md:max-w-[200px] md:h-[350px] lg:max-w-[300px] lg:h-[400px] xs:max-w-[130px] xs:h-[200px] max-[400px]:max-w-[100px] max-[400px]:h-[160px] rounded-lg shadow-md mx-auto transition-transform duration-300 ease-in-out hover:scale-[1.01] hover:shadow-xl" />
+          </div>
+        </div>
+
+        <!-- Slide 5 -->
+        <div class="swiper-slide">
+          <div class="p-2">
+            <img src="./image/POSTER6.webp" alt="Madhubani"
+              class="bg-purple-800 object-cover w-full max-w-[360px] h-[500px] sm:max-w-[280px] sm:h-[400px] md:max-w-[200px] md:h-[350px] lg:max-w-[300px] lg:h-[400px] xs:max-w-[130px] xs:h-[200px] max-[400px]:max-w-[100px] max-[400px]:h-[160px] rounded-lg shadow-md mx-auto transition-transform duration-300 ease-in-out hover:scale-[1.01] hover:shadow-xl" />
+          </div>
+        </div>
+ <div class="swiper-slide">
+          <div class="p-2">
+            <img src="./image/POSTER8.webp" alt="Madhubani"
+              class="bg-purple-800 object-cover w-full max-w-[360px] h-[500px] sm:max-w-[280px] sm:h-[400px] md:max-w-[200px] md:h-[350px] lg:max-w-[300px] lg:h-[400px] xs:max-w-[130px] xs:h-[200px] max-[400px]:max-w-[100px] max-[400px]:h-[160px] rounded-lg shadow-md mx-auto transition-transform duration-300 ease-in-out hover:scale-[1.01] hover:shadow-xl" />
+          </div>
+        </div>
+
+      </div>
+      </div>
+   
+
+      <!-- Swiper Controls -->
+      <div class="swiper-button-prev"></div>
+      <div class="swiper-button-next"></div>
+      <div class="swiper-pagination"></div>
+    </div>
+  </div>
+</section>
+<!-- our product end -->
+
+<!-- award start -->
+<section class="py-12">
+  <div class="container max-w-full mx-auto">
+    <!-- Title -->
+    <div class="text-center mb-8">
+      <h5 class="text-[50px] mb-5 font-normal text-purple-800 font-serif">
+        Awards & Recognition
+      </h5>
+    </div>
+
+    <!-- Swiper -->
+    <div class="swiper mySwiper pb-12">
+      <div class="swiper-wrapper">
+        <!-- Slide 1 -->
+        <div class="swiper-slide flex justify-center">
+          <img src="./image/Golden-award-ceremony-logo-honor-optimization-awards-ceremony_121735_wh1200.png"
+               alt="Award 1"
+               class="w-full max-w-[150px] max-h-[200px] h-auto mx-auto block">
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="swiper-slide flex justify-center">
+          <img src="./image/Adobe Express - file (26).png"
+               alt="Award 2"
+               class="w-full max-w-[150px] max-h-[200px]  h-auto mx-auto block">
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="swiper-slide flex justify-center">
+          <img src="./image/awards-best-costume-design-wreath-260nw-570302005.webp"
+               alt="Award 3"
+               class="w-full max-w-[150px] max-h-[200px] h-auto mx-auto block">
+        </div>
+
+        <!-- Slide 4 -->
+        <div class="swiper-slide flex justify-center">
+          <img src="./image/pngtree-golden-award-badge-vector-illustration-png-image_12260036.png"
+               alt="Award 4"
+               class="w-full max-w-[150px] max-h-[200px] h-auto mx-auto block">
+        </div>
+
+        <!-- Slide 5 -->
+        <div class="swiper-slide flex justify-center">
+          <img src="./image/pngtree-circle-best-award-medal-in-black-gold-color-with-paddy-symbol-png-image_9267832.png"
+               alt="Award 5"
+               class="w-full max-w-[150px] max-h-[200px] h-auto mx-auto block">
+        </div>
+
+        <!-- Slide 6 -->
+        <div class="swiper-slide flex justify-center">
+          <img src="./image/png-transparent-best-seller-award-logo-ribbon-award-gold-medal-best-seller-text-label-medal.png"
+               alt="Award 6"
+               class="w-full max-w-[150px] max-h-[200px] h-auto mx-auto block">
+        </div>
+
+        <!-- Slide 7 -->
+         <!-- <div class="swiper-slide flex justify-center">
+          <img src="./image/awards-best-costume-design-wreath-260nw-570302005.webp"
+               alt="Award 7"
+               class="w-full max-w-[150px] h-auto mx-auto block">
+        </div>
+      </div>  -->
+
+      <!-- Navigation -->
+      <div class="swiper-button-prev text-black"></div>
+      <div class="swiper-button-next text-black"></div>
+    </div>
+  </div>
+</section>
+<!-- award end -->
+
+<!-- why choose us -->
+<section class="pt-24 bg-white">
+  <div class="container mx-auto px-4">
+    <!-- Heading -->
+    <h6 class="text-center text-[30px] md:text-[50px] mb-5 font-normal text-purple-700 font-serif">
+      Shop Sarees Online with Confidence at 
+      Barsha Silpayan
+    </h6>
+
+    <!-- Paragraph -->
+    <p class="text-center mb-8 text-[16px] leading-7 text-gray-600 font-poppins">
+      “Saree is an art and you are the canvas.” This is an eternal truth that there are few things which never go out of style and delicate women in elegant sarees is one of them. But it is also true that fashion changes very quickly and for this reason 
+      <strong class=" text-purple-700">Barsha Silpayan</strong>, a leading textile company 
+      <strong class="font-semibold">established in 1993</strong>, specializing in Indian textiles such as 
+      <strong class="font-semibold">Kantha Stitch</strong> and <strong class="font-semibold">Tussar</strong>, brings perfect fashion that stays forever.
+    </p>
+
+    <!-- Subheading -->
+    <h6 class="text-[30px] mb-5 font-normal text-purple-700 font-serif">
+      Why Choose Us?
+    </h6>
+
+    <!-- Paragraphs -->
+    <p class="text-[16px] leading-7 text-gray-600 font-poppins mb-4">
+      “A woman should have two things – Class and Charm.” You know that life is too short to be the same person every day. Keeping in mind the growing demand of online shopping, 
+      <strong class="font-semibold text-purple-700">Barsha Silpayan</strong> brings to you a new and fashionable way of shopping. With more than 
+      <strong class="font-semibold">10,000 skilled workers</strong>, we not only create world-class sarees but also empower artisans and promote traditional Indian handloom.
+    </p>
+
+    <p class="text-[16px] leading-7 text-gray-600 font-poppins mb-4">
+      From our online store you can shop with great conviction and quickly find your desired clothes with the best deals and reliable support. Here you will get the latest designs and traditional sarees that carry India’s rich heritage. 
+      Our exclusive collection includes: <strong>Kantha Stitch Sarees</strong> (our specialization), <strong>Tussar Saree</strong>, 
+      <strong>Madhubani Sarees</strong>, <strong>Gujarati Stitched Sarees</strong>, <strong>Batik Sarees</strong>, 
+      <strong>Resham Kota Sarees</strong>, <strong>Chanderi Sarees</strong>, <strong>Phulkari Sarees</strong>, 
+      <strong>Bangalore Silk Sarees</strong>, <strong>Pure Silk Sarees</strong>.
+    </p>
+
+    <p class="text-[16px] leading-7 text-gray-600 font-poppins mt-4 mb-4">
+      Now, you don’t have to worry about attending weddings, parties, or cultural occasions. We bring you an exotic collection of 
+      <strong class="font-semibold text-purple-700">designer sarees, party sarees, and reception sarees</strong> that truly make you look more graceful and charming.
+    </p>
+
+    <p class="text-[16px] leading-7 text-gray-600 font-poppins mb-6">
+      Our embroidered and handwoven creations reflect both tradition and elegance. Every saree is carefully crafted to highlight India’s rich textile artistry while offering you the confidence of wearing something unique. 
+      At <strong class="font-semibold text-purple-700">Barsha Silpayan</strong>, our happiness depends on your shopping experience with us. We are committed to providing 
+      <strong class="font-semibold">100% genuine quality products, timely delivery, artisan empowerment, and exclusive discounts</strong> on every product.
+    </p>
+
+    <!-- Closing Highlight -->
+    <h4 class="text-center font-poppins text-[20px] font-semibold text-purple-700 mb-5">
+      Check out our online store daily and stay updated with the latest fashion trends in Indian textiles.
+    </h4>
+  </div>
+</section>
+
+<!-- why choose end -->
+
+<!-- compasion start -->
+<section class="py-12">
+  <div class="container mx-auto">
+    <div class="text-center font-[Poppins] text-2xl font-semibold">
+      <h6>If your compassion does not include yourself, it is incomplete.</h6>
+      <p class="font-[Lavishly-yours] font-normal italic text-4xl my-4">A.Mondal</p>
+      <p class="text-lg font-semibold font-[Poppins]">Anisha Mondal (Barsha)</p>
+      <p class="text-lg font-semibold text-purple-500 font-[Poppins]">
+        Founder, Barsha Silpayan
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- compassion end -->
+
+<!-- newsletter start -->
+ <section class="bg-[#efd7ec]">
+  <h3
+    class="pt-8 text-[22px] text-purple-800 text-center transition-colors duration-300 hover:text-pink-600"
+  >
+    Subscribe to our newsletter
+  </h3>
+
+  <form class="w-full max-w-3xl mx-auto text-center mt-6">
+    <div
+      class="flex flex-wrap gap-4 mb-5 justify-center"
+    >
+      <!-- Name -->
+      <div class="flex-1 min-w-[280px]">
+        <input
+          type="text"
+          placeholder="Name"
+          required
+          class="w-full bg-transparent border-0 border-b border-purple-800 text-gray-700 px-2 py-2 text-base placeholder-purple-800 focus:outline-none focus:border-orange-500"
+        />
+      </div>
+
+      <!-- Email -->
+      <div class="flex-1 min-w-[280px]">
+        <input
+          type="email"
+          placeholder="Email"
+          required
+          class="w-full bg-transparent border-0 border-b border-purple-800 text-gray-700 px-2 py-2 text-base placeholder-purple-800 focus:outline-none focus:border-orange-500"
+        />
+      </div>
+    </div>
+
+    <!-- Subscribe Button -->
+    <button
+      type="submit"
+      class="bg-purple-800 text-white px-6 py-2 rounded-full text-base cursor-pointer transition-all duration-300 hover:bg-pink-600 mb-8"
+    >
+      Subscribe
+    </button>
+  </form>
+</section>
+<!-- newsletter end -->
+ <!-- footer start -->
+<section class="bg-gray-900 text-gray-200 py-12 mt-auto">
+  <div class="container mx-auto px-4">
+    <div class="flex flex-wrap justify-between gap-8">
+
+      <!-- Logo + Contact -->
+      <div class="flex-1 min-w-[200px] mb-8 text-center">
+        <a href="#" class="flex items-center gap-3 mb-4">
+          <img src="./image/barsha-silpayan logo.png" alt="barsha-silpayan Logo" class="max-h-32">
+        </a>
+        <ul class="space-y-2 text-sm">
+          <li>Address: Santiniketan Road, Opposite Of Senco Gold</li>
+          <li>Email: <a href="mailto:barshasilpayan@gmail.com" class="hover:text-pink-500">barshasilpayan@gmail.com</a></li>
+          <li>Mobile: <a href="tel:8436185258" class="hover:text-pink-500">8436185258</a></li>
+          <li>Whatsapp: <a href="tel:9883925106" class="hover:text-pink-500">9883925106</a></li>
+        </ul>
+      </div>
+
+      <!-- Information -->
+      <div class="flex-1 min-w-[200px] mb-8 mt-10 text-center">
+        <h4 class="text-lg font-bold mb-4 hover:text-pink-500">Information</h4>
+        <ul class="space-y-2">
+          <li><a href="home" class="hover:text-pink-500">Home</a></li>
+          <li><a href="aboutus" class="hover:text-pink-500">About Us</a></li>
+          <li><a href="Our Legacy & Heritage" class="hover:text-pink-500">Category</a></li>
+          <li><a href="Artistian Stories" class="hover:text-pink-500">Blog</a></li>
+          <li><a href="Our Sustainable Approach" class="hover:text-pink-500">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <!-- Customer Support -->
+      <div class="flex-1 min-w-[200px] mb-8 mt-10 text-center">
+        <h4 class="text-lg font-bold mb-4 hover:text-pink-500">Customer Support</h4>
+        <ul class="space-y-2">
+          <li><a href="home" class="hover:text-pink-500">How to Place an Order</a></li>
+          <li><a href="aboutus" class="hover:text-pink-500">How to Make Payment</a></li>
+          <li><a href="Why Kantha stitch Saree" class="hover:text-pink-500">Orders and Returns</a></li>
+          <li><a href="Our Legacy & Heritage" class="hover:text-pink-500">Advanced Search</a></li>
+          <li><a href="Artistian Stories" class="hover:text-pink-500">Privacy Policy</a></li>
+          <li><a href="Our Sustainable Approach" class="hover:text-pink-500">Privacy and Cookie Policy</a></li>
+        </ul>
+      </div>
+
+      <!-- Help & Policies -->
+      <div class="flex-1 min-w-[200px] mb-8 mt-10 text-center">
+        <h4 class="text-lg font-bold mb-4 hover:text-pink-500">Help & Policies</h4>
+        <ul class="space-y-2">
+          <li><a href="home" class="hover:text-pink-500">Terms & Conditions</a></li>
+          <li><a href="aboutus" class="hover:text-pink-500">Privacy Policy</a></li>
+          <li><a href="Why Kantha stitch Saree" class="hover:text-pink-500">Shipping & Delivery</a></li>
+          <li><a href="Our Legacy & Heritage" class="hover:text-pink-500">Return & Cancellation</a></li>
+          <li><a href="Artistian Stories" class="hover:text-pink-500">Where is my Order</a></li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Social Icons -->
+  <div class="flex justify-center flex-wrap gap-4 my-6 ">
+    <a href="https://www.facebook.com/share/1B7oTwrV8X/" aria-label="Facebook" class="w-10 h-10 flex items-center justify-center rounded-full bg-white/10 hover:bg-pink-500 transition-transform duration-300 hover:-translate-y-1">
+      <i class="fab fa-facebook-f"></i>
+    </a>
+    <a href="#" aria-label="YouTube" class="w-10 h-10 flex items-center justify-center rounded-full bg-white/10 hover:bg-pink-500 transition-transform duration-300 hover:-translate-y-1">
+      <i class="fab fa-youtube"></i>
+    </a>
+    <a href="#" aria-label="Twitter" class="w-10 h-10 flex items-center justify-center rounded-full bg-white/10 hover:bg-pink-500 transition-transform duration-300 hover:-translate-y-1">
+      <i class="fab fa-twitter"></i>
+    </a>
+    <a href="https://www.instagram.com/silpayanbarsha?igsh=NTl3OWp2cTdxcGhv" aria-label="Instagram" class="w-10 h-10 flex items-center justify-center rounded-full bg-white/10 hover:bg-pink-500 transition-transform duration-300 hover:-translate-y-1">
+      <i class="fab fa-instagram"></i>
+    </a>
+  </div>
+
+  <!-- Copyright -->
+  <div class="container mx-auto px-4">
+    <div class="text-center text-sm text-gray-400 border-t border-white/10 pt-6">
+      © 2025 Barsha Shilpayan. Crafting elegance since 1993. All rights reserved.
+    </div>
+  </div>
+</section>
+
+ <!-- footer end -->
+        <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/8.4.5/swiper-bundle.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script>
+        <script src="./js/index.js"></script>
+        <script>
+            
+            </script>
+</body>
+
+</html>
